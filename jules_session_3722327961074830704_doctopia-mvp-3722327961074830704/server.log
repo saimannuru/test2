@@ -1,0 +1,14 @@
+
+> doctopia@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+- Environments: .env
+✓ Ready in 546ms
+
+○ Compiling /admin/dashboard ...
+ GET /admin/dashboard 200 in 4.9s (next.js: 4.3s, application-code: 638ms)
+ GET /admin/content/topics 200 in 969ms (next.js: 591ms, application-code: 377ms)
+ GET / 200 in 1456ms (next.js: 888ms, application-code: 568ms)
